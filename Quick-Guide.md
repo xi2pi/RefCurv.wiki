@@ -2,7 +2,7 @@ This Quick Guide serves as a short tutorial introducing the functions of RefCurv
 
 Once RefCurv is launched, the main window appears as shown below.
 
-![](https://raw.githubusercontent.com/xi2pi/RefCurv/master/docs/quickguide/load_data_2.png)
+![](https://raw.githubusercontent.com/xi2pi/RefCurv/master/docs/quickguide/refcurv_qg1.png)
 
 ## Loading data
 Data can be loaded into RefCurv by navigating to "Load Data" in the File menu.
