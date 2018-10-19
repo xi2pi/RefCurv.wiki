@@ -1,7 +1,7 @@
 ## Requirements
 RefCurv has been developed for Windows computers (make sure that you have administration rights). For RefCurv v0.4.0 it is necessary to install [R](https://cran.r-project.org/bin/windows/base/) (3.3.2) on your computer. 
 
-Furthermore, following R add-on packages are required: gamlss (5.0-5), pander (0.6.0), dplyr (0.5.0) and tidyr (0.6.0). We tested RefCurv with the package versions in the brackets.
+Furthermore, following R add-on packages are required: gamlss (5.0-5), pander (0.6.0), dplyr (0.5.0) and tidyr (0.6.0). We tested RefCurv with the package versions given in the brackets.
 
 
 ## Setup (for v0.4.0)
