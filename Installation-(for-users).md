@@ -1,11 +1,11 @@
 ## Requirements
-RefCurv has been developed for Windows computers (make sure that you have administration rights). For RefCurv v0.4.0 it is necessary to install R (3.3.2) on your computer. 
+RefCurv has been developed for Windows computers (make sure that you have administration rights). For RefCurv v0.4.0 it is necessary to install [R](https://cran.r-project.org/bin/windows/base/) (3.3.2) on your computer. 
 
 Furthermore, following R add-on packages are required: gamlss (5.0-5), pander (0.6.0), dplyr (0.5.0) and tidyr (0.6.0). We tested RefCurv with the package versions in the brackets.
 
 
 ## Setup (for v0.4.0)
-Download [RefCurv v0.4.0], unpack the folder and execute refcurv.exe.
+Download [RefCurv v0.4.0](https://github.com/xi2pi/RefCurv/releases/tag/v0.4.0-zip), unpack the folder and execute refcurv.exe.
 
 ## Troubleshooting
 In case of installation problems, try to unpack the .zip folder of RefCurv on an external hard disk and execute it there.
