@@ -1,4 +1,4 @@
-RefCurv enables the user to fit GAMLSS models to data. These models can be graphically depicted as percentile curves.
+RefCurv enables users to fit GAMLSS models to data. These models can be graphically depicted as percentile curves.
 
 After data has been chosen in the main window, the model fitting window opens by navigating to "model" -> "model fitting" in the menu bar at the top.
 In the model fitting dialog, users can specify model parameters. For the non-parametric models in RefCurv, parameters are the effective degree of freedom (e.d.f) for L, M, and S.
